@@ -1,0 +1,27 @@
+Issue Type,Project Key,Summary,Description,Labels,Epic Name,Epic Link
+Epic,APSC,Backend API,Serve product data and health endpoints,backend,Backend API,
+Epic,APSC,Product Catalog,Product listing, filtering and sorting,catalog,Product Catalog,
+Epic,APSC,Shopping Cart,Add/remove and persist cart features,cart,Shopping Cart,
+Epic,APSC,State Management,Redux store and middleware fixes,state,State Management,
+Epic,APSC,Styling & Build,Replace node-sass and build fixes,build,Styling & Build,
+Epic,APSC,Dev Experience,Reliable start scripts and tooling,dev,Dev Experience,
+Epic,APSC,Tests & CI,Unit/integration tests and CI pipeline,ci,Tests & CI,
+Story,APSC,Products endpoint,Serve product list from server/data/products.json,backend, ,Backend API
+Story,APSC,Health endpoint,Add /health returning {"ok":true},backend, ,Backend API
+Story,APSC,CORS for dev,Enable CORS for localhost:3000,backend, ,Backend API
+Story,APSC,Fetch & render product list,Display products with image/title/price/catalog,frontend, ,Product Catalog
+Story,APSC,Filter by size,Filter products by selected sizes,frontend, ,Product Catalog
+Story,APSC,Sort by price,Sort products ascending/descending,frontend, ,Product Catalog
+Story,APSC,Unit tests for shelf,Add tests for Shelf and Product components,tests, ,Product Catalog
+Story,APSC,Add to cart,Add product to floating cart on click,cart, ,Shopping Cart
+Story,APSC,Remove from cart,Remove item updates cart and totals,cart, ,Shopping Cart
+Story,APSC,Persist cart across reloads,Save cart/total to localStorage,cart, ,Shopping Cart
+Story,APSC,Cart unit tests,Tests for add/remove/persistence,tests, ,Shopping Cart
+Story,APSC,Fix middleware,Correct redux-thunk import in store.js,backend, ,State Management
+Story,APSC,Safe initial state,Handle empty localStorage without errors,backend, ,State Management
+Story,APSC,Replace node-sass with sass,Use Dart Sass to avoid native builds,build, ,Styling & Build
+Story,APSC,Address Sass warnings,Review legacy JS API deprecation,build, ,Styling & Build
+Story,APSC,Reliable npm start,Ensure concurrently runs backend+frontend reliably,dev, ,Dev Experience
+Story,APSC,Build sanity check,Ensure npm run build completes,dev, ,Dev Experience
+Story,APSC,Separate e2e,Isolate legacy e2e to avoid native builds,ci, ,Tests & CI
+Story,APSC,Add CI workflow,Create GitHub Action for install/test/build,ci, ,Tests & CI
